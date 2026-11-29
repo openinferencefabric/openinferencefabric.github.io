@@ -133,6 +133,10 @@ ul.points li { margin: 8px 0; max-width: 68ch; }
       and an NVIDIA RTX A6000 in the same machine. <strong>The gap is the same on both GPUs, and it is not in the GPU or the
       engine: it is in how vLLM's single API process hands each first token back to the user.</strong> vLLM's own options
       close most of it.</p>
+    <p class="note" style="border-left:3px solid var(--saffron);padding-left:12px;margin-top:18px"><strong>Update, 29 November:</strong>
+      <a href="../dynamo-ttft-part-2/">part 2</a> repeats this with real prefill and random arrivals. Most prompts here came
+      from vLLM's prefix cache and the fixed user count sent requests in waves; without both, Dynamo's lead is about 2 ms per
+      1,000 prompt tokens, not 40%.</p>
   </section>
 
   <section class="kpis" aria-label="The answer in four numbers">

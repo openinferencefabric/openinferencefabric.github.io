@@ -101,6 +101,18 @@ a:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; border
   <section class="reports" aria-label="Reports">
     <article class="card">
       <div>
+        <h2><a href="dynamo-ttft-part-2/">Dynamo's first token, part 2: about 2 ms per 1,000 prompt tokens</a></h2>
+        <p>Prefill and decode separated on the same W7900 and A6000, with the prefix cache off and random arrivals. Decoding is identical; Dynamo's first-token lead is prompt preparation outside the engine, and part 1's 40% came from a warm cache and requests arriving in waves.</p>
+        <div class="tags"><span class="tag amd">AMD W7900 · ROCm</span><span class="tag nv">NVIDIA A6000 · CUDA</span><span class="tag">Qwen3-0.6B · Qwen3-8B</span><span class="tag">29 Nov 2026</span></div>
+      </div>
+      <div class="kpis">
+        <div class="kpi hi"><div class="v">≈2 ms</div><div class="k">first-token lead per 1K prompt tokens, random arrivals</div></div>
+        <div class="kpi"><div class="v">±2.4%</div><div class="k">time between tokens, 48 decode points</div></div>
+      </div>
+      <div class="open"><a class="go" href="dynamo-ttft-part-2/">Read part 2</a><a href="https://github.com/openinferencefabric/oif/blob/bench/b3a-prefill-decode/docs/evidence/B-3a/README.md">Evidence and data</a></div>
+    </article>
+    <article class="card">
+      <div>
         <h2><a href="dynamo-ttft-deep-dive/">Why Dynamo's first token comes sooner than vLLM's own server</a></h2>
         <p>The same benchmark on a Radeon PRO W7900 and an RTX A6000 in one machine, traced to the millisecond: the gap is the same on AMD and NVIDIA, and it sits in vLLM's single API process, not in the GPU or the engine.</p>
         <div class="tags"><span class="tag amd">AMD W7900 · ROCm</span><span class="tag nv">NVIDIA A6000 · CUDA</span><span class="tag">vLLM 0.33.0</span><span class="tag">Dynamo 1.7.0</span></div>
