@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-11-27T15:13:41Z",
+ "generated": "2026-11-29T14:22:13Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042"
  ],
@@ -282,7 +282,8 @@
    "comments": 5,
    "labels": [
     "enhancement",
-    "community"
+    "community",
+    "team/platform"
    ],
    "last_comment": {
     "at": "2026-11-26T20:51:06Z",
@@ -292,7 +293,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "[feature] AMD GPU metrics from the AMD GPU Operator's Device Metrics Exporter",
-   "updated": "2026-11-26T20:51:06Z"
+   "updated": "2026-11-29T08:35:05Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/3948": {
    "closed_reason": null,
@@ -498,7 +499,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "feat(fractiond): limit AMD GPU memory with the dmem cgroup",
-   "updated": "2026-11-26T20:50:49Z"
+   "updated": "2026-11-29T09:00:12Z"
   },
   "https://github.com/kubernetes-sigs/kwok/issues/1802": {
    "closed_reason": null,
