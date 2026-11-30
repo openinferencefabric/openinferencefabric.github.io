@@ -22,7 +22,8 @@
       {"url": "https://github.com/kai-scheduler/gpu-fractioning/pull/175#issuecomment-6841571283", "date": "2026-11-13", "note": "Lab result on the W7900 node, 11/11: readiness, 4096 MiB dmem.max on create, no dmem.min, re-apply in place after fractiond was down, fail-closed with the clear error; suggests AMD metrics as a follow-up PR"}
      ,
               {"url": "https://github.com/kai-scheduler/gpu-fractioning/pull/175#issuecomment-6908219007", "date": "2026-11-16", "note": "Asked danbar2 for a re-review: every review point addressed (261f6ce, 584b4b8), lab results posted"},
-              {"url": "https://github.com/kai-scheduler/gpu-fractioning/pull/175#issuecomment-7203131911", "date": "2026-11-27", "note": "Second review: all four points fixed in fa42620 (test race, readiness re-check, one dmem.capacity read per sync, best-effort re-apply documented); rebased on main with every commit signed; four inline replies"}]}
+              {"url": "https://github.com/kai-scheduler/gpu-fractioning/pull/175#issuecomment-7203131911", "date": "2026-11-27", "note": "Second review: all four points fixed in fa42620 (test race, readiness re-check, one dmem.capacity read per sync, best-effort re-apply documented); rebased on main with every commit signed; four inline replies"},
+              {"url": "https://github.com/kai-scheduler/gpu-fractioning/pull/175#issuecomment-7271623420", "date": "2026-11-30", "note": "Third review: both non-blocking nits fixed in 02049b3 (re-check documented in docs/amd; startAMDRecheck idempotent, zero interval guarded); two inline replies; asks again for the fork-PR CI run"}]}
    ]
   },
   {
@@ -101,7 +102,8 @@
     {"url": "https://github.com/dsx-ai-factory/run-ai/pull/3949", "kind": "pr", "ref": "R3", "date": "2026-11-01",
      "summary": "go-operator: report GPU fractions unavailable when the fractioning daemons have no target nodes (fixes #3941).",
      "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/pull/3949#issuecomment-6805788429", "date": "2026-11-11", "note": "Reply to 'we are reviewing it': the bug is not AMD-specific; asked for issue/approved on #3941 so the required check passes; rebase and rerun before merge"},
-              {"url": "https://github.com/dsx-ai-factory/run-ai/pull/3949#issuecomment-7156530956", "date": "2026-11-25", "note": "Addressed the 4 review notes from #3941 (fail open, one findCondition helper, mixed-case test, release-3.0 backport #5996); rebased on main"}]},
+              {"url": "https://github.com/dsx-ai-factory/run-ai/pull/3949#issuecomment-7156530956", "date": "2026-11-25", "note": "Addressed the 4 review notes from #3941 (fail open, one findCondition helper, mixed-case test, release-3.0 backport #5996); rebased on main"},
+              {"url": "https://github.com/dsx-ai-factory/run-ai/pull/3949#issuecomment-7271626509", "date": "2026-11-30", "note": "kandelira's two suggestions applied in 79bf18e5 (findCondition returns a pointer; no-target-nodes falls through); no behaviour change; asks whether to mirror on backport #5996"}]},
     {"url": "https://github.com/dsx-ai-factory/run-ai/issues/3942", "kind": "issue", "ref": "R4", "date": "2026-11-01",
      "summary": "A setting to replace the New cluster wizard when clusters are installed by other tooling.",
      "ours": [
