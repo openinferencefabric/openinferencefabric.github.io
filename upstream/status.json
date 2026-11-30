@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-11-30T07:27:01Z",
+ "generated": "2026-11-30T17:04:07Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042"
  ],
@@ -167,21 +167,21 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3942": {
    "closed_reason": "reopened",
-   "comments": 10,
+   "comments": 11,
    "labels": [
     "area/installation",
     "community",
     "team/infra"
    ],
    "last_comment": {
-    "at": "2026-11-25T08:02:20Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-7156534544"
+    "at": "2026-11-30T07:27:28Z",
+    "author": "nsober",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-7271753934"
    },
-   "reply_waiting": false,
+   "reply_waiting": true,
    "state": "open",
    "title": "[feature] A setting to replace the New cluster wizard when clusters are installed by other tooling",
-   "updated": "2026-11-25T08:02:20Z"
+   "updated": "2026-11-30T07:27:28Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3943": {
    "closed_reason": "completed",
@@ -325,17 +325,17 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/3950": {
    "closed_reason": null,
-   "comments": 4,
+   "comments": 5,
    "labels": [],
    "last_comment": {
-    "at": "2026-11-11T19:37:16Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/dsx-ai-factory/run-ai/pull/3950#issuecomment-6805464072"
+    "at": "2026-11-30T11:55:54Z",
+    "author": "TomB30",
+    "url": "https://github.com/dsx-ai-factory/run-ai/pull/3950#issuecomment-7277715859"
    },
-   "reply_waiting": false,
+   "reply_waiting": true,
    "state": "closed",
    "title": "cluster-sync: count AMD GPUs (amd.com/gpu) in the node inventory",
-   "updated": "2026-11-11T19:37:16Z"
+   "updated": "2026-11-30T11:55:54Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/5996": {
    "closed_reason": null,
@@ -461,7 +461,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "fix(binder): do not modify the configured reservation pod resources",
-   "updated": "2026-11-25T08:01:44Z"
+   "updated": "2026-11-30T14:42:40Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2766": {
    "closed_reason": null,
@@ -471,7 +471,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "fix(binder): do not modify the configured reservation pod resources",
-   "updated": "2026-11-25T08:01:49Z"
+   "updated": "2026-11-30T14:42:55Z"
   },
   "https://github.com/kai-scheduler/gpu-fractioning/issues/173": {
    "closed_reason": null,
@@ -497,9 +497,9 @@
     "url": "https://github.com/kai-scheduler/gpu-fractioning/pull/175#issuecomment-7271623420"
    },
    "reply_waiting": false,
-   "state": "open",
+   "state": "merged",
    "title": "feat(fractiond): limit AMD GPU memory with the dmem cgroup",
-   "updated": "2026-11-30T07:20:32Z"
+   "updated": "2026-11-30T12:47:50Z"
   },
   "https://github.com/kubernetes-sigs/kwok/issues/1802": {
    "closed_reason": null,
