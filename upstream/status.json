@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-01T23:59:07Z",
+ "generated": "2026-12-03T05:11:10Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042"
  ],
@@ -115,8 +115,10 @@
    "comments": 4,
    "labels": [
     "bug",
+    "cluster-sync",
     "area/resource-management",
-    "community"
+    "community",
+    "team/platform"
    ],
    "last_comment": {
     "at": "2026-11-18T19:15:22Z",
@@ -126,7 +128,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "[bug] cluster-sync: AMD GPUs missing from the node inventory (type, count) and from the Overview GPU total",
-   "updated": "2026-12-01T09:17:37Z"
+   "updated": "2026-12-02T09:13:01Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3940": {
    "closed_reason": "duplicate",
@@ -392,17 +394,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556": {
    "closed_reason": null,
-   "comments": 5,
+   "comments": 6,
    "labels": [],
    "last_comment": {
-    "at": "2026-11-25T08:02:38Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7156540210"
+    "at": "2026-12-02T12:22:35Z",
+    "author": "enoodle",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7345244764"
    },
-   "reply_waiting": false,
+   "reply_waiting": true,
    "state": "open",
    "title": "feat: GPU fractions on AMD GPU nodes (amd.com/gpu)",
-   "updated": "2026-11-25T08:02:38Z"
+   "updated": "2026-12-02T12:22:35Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/2593": {
    "closed_reason": "completed",
