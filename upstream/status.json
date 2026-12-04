@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-03T05:11:10Z",
+ "generated": "2026-12-04T06:02:46Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042"
  ],
@@ -341,13 +341,17 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/5996": {
    "closed_reason": null,
-   "comments": 1,
+   "comments": 2,
    "labels": [],
-   "last_comment": null,
-   "reply_waiting": false,
+   "last_comment": {
+    "at": "2026-12-03T09:38:59Z",
+    "author": "camielRunai",
+    "url": "https://github.com/dsx-ai-factory/run-ai/pull/5996#issuecomment-7373999592"
+   },
+   "reply_waiting": true,
    "state": "open",
    "title": "[release-3.0] go-operator: GPU fractions unavailable when the fractioning daemons have no target nodes",
-   "updated": "2026-11-25T08:01:40Z"
+   "updated": "2026-12-03T09:38:59Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/1544": {
    "closed_reason": null,
