@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-16T18:48:49Z",
+ "generated": "2026-12-16T18:53:21Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -32,19 +32,19 @@
   },
   "https://github.com/ROCm/rocm-systems/issues/14860": {
    "closed_reason": null,
-   "comments": 4,
+   "comments": 5,
    "labels": [
     "status: assessed"
    ],
    "last_comment": {
-    "at": "2026-12-05T15:20:56Z",
-    "author": "nigelhutch",
-    "url": "https://github.com/ROCm/rocm-systems/issues/14860#issuecomment-7440339696"
+    "at": "2026-12-16T18:52:18Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/ROCm/rocm-systems/issues/14860#issuecomment-7782038045"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "[Feature]: hipMemGetInfo and the HSA memory pool size ignore the cgroup dmem.max VRAM limit",
-   "updated": "2026-12-05T23:04:12Z"
+   "updated": "2026-12-16T18:52:18Z"
   },
   "https://github.com/ROCm/rocm-systems/issues/14861": {
    "closed_reason": null,
@@ -58,7 +58,7 @@
   },
   "https://github.com/ROCm/rocm-systems/pull/16042": {
    "closed_reason": null,
-   "comments": 8,
+   "comments": 9,
    "kind": "pr",
    "labels": [
     "project: rocr-runtime",
@@ -66,14 +66,14 @@
     "Not ready to Review"
    ],
    "last_comment": {
-    "at": "2026-11-27T00:34:22Z",
-    "author": "cfreeamd",
-    "url": "https://github.com/ROCm/rocm-systems/pull/16042#issuecomment-7206572149"
+    "at": "2026-12-16T18:52:16Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/ROCm/rocm-systems/pull/16042#issuecomment-7782037168"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "fix(rocr): report the dmem cgroup VRAM cap as pool size and free memory",
-   "updated": "2026-12-05T23:05:49Z"
+   "updated": "2026-12-16T18:52:16Z"
   },
   "https://github.com/ai-dynamo/dynamo/issues/21030": {
    "closed_reason": null,
