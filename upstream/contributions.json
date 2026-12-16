@@ -182,7 +182,8 @@
     {"url": "https://github.com/ai-dynamo/dynamo/pull/12537", "kind": "comment", "ref": "D1", "date": "2026-11-11",
      "summary": "ROCm container device for vLLM and SGLang (opened by andyluo7; OIF's Dynamo fork builds on it). Closed for inactivity; we asked for it to be reopened, with our four follow-up commits and W7900 results.",
      "links": [{"label": "fork branch", "url": "https://github.com/openinferencefabric/dynamo/tree/rocm"}, {"label": "benchmark", "url": "https://manmohanbrahma.github.io/gpu-benchmark/w7900-dynamo-vs-vllm/"}],
-     "ours": [{"url": "https://github.com/ai-dynamo/dynamo/pull/12537#issuecomment-6802330157", "date": "2026-11-11", "note": "Asks to reopen: what the fork changed and why, the image and W7900 results against plain vLLM 0.33.0, what is untested; offers a follow-up PR keeping the author's commits"}]}
+     "ours": [{"url": "https://github.com/ai-dynamo/dynamo/pull/12537#issuecomment-6802330157", "date": "2026-11-11", "note": "Asks to reopen: what the fork changed and why, the image and W7900 results against plain vLLM 0.33.0, what is untested; offers a follow-up PR keeping the author's commits"},
+              {"url": "https://github.com/ai-dynamo/dynamo/pull/12537#issuecomment-7771493660", "date": "2026-12-16", "note": "Second request to the ops code owners: main moved ~900 commits; porting onto current main and testing on the W7900, then opening a new PR from the OIF fork that credits the author, unless they prefer a reopen"}]}
    ]
   }
  ]
