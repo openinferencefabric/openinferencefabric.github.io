@@ -130,7 +130,9 @@
      "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/issues/3947#issuecomment-6842107938", "date": "2026-11-13", "note": "Run:ai could not reproduce it; answered that it may have come from the two-copy cluster-redis issue (#3943) and promised a re-test with one copy, proxy logs and a stripped HAR"},
               {"url": "https://github.com/dsx-ai-factory/run-ai/issues/3947#issuecomment-6843447475", "date": "2026-11-13", "note": "No re-test after all (seen only over a slow VPN path while cluster-redis had two copies); closed as not planned"}]},
     {"url": "https://github.com/dsx-ai-factory/run-ai/pull/5996", "kind": "pr", "ref": "R3", "date": "2026-11-25",
-     "summary": "[release-3.0] backport of #3949: GPU fractions unavailable when the fractioning daemons have no target nodes (fixes #3941)."}
+     "summary": "[release-3.0] backport of #3949: GPU fractions unavailable when the fractioning daemons have no target nodes (fixes #3941)."},
+    {"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040", "kind": "pr", "ref": "R4", "date": "2026-12-16",
+     "summary": "Cancel on step 2 of the New cluster flow: deletes a never-connected cluster created on step 1 and returns to the Clusters list; on a connected cluster or a failed delete, shows the error and stays on step 2 (fixes #3942)."}
    ]
   },
   {
