@@ -40,7 +40,8 @@
       {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7768889186", "date": "2026-12-16", "note": "Links the design issue #3015 (enoodle agreed 2026-12-02); this issue stays the tracker for AMD sharing through DRA"}
      ]},
     {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015", "kind": "issue", "ref": "K11", "date": "2026-12-16",
-     "summary": "Design: fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075). Today the queue is charged a whole GPU per share, and the node counts shares of one GPU as one device; proposes consumed/capacity per share, 1 GPU while pending (as #2951), shares keyed by shareID."},
+     "summary": "Design: fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075). Today the queue is charged a whole GPU per share, and the node counts shares of one GPU as one device; proposes consumed/capacity per share, 1 GPU while pending (as #2951), shares keyed by shareID.",
+     "ours": [{"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-7781913667", "date": "2026-12-16", "note": "Answers negz (Modelplane): accounting is the gap, fit already works; single-type pools make the pending fraction known (Q3); vLLM memory reporting sits below KAI (AMD: dmem + ROCr #16042), workaround: scale --gpu-memory-utilization by the share"}]},
     {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2554", "kind": "issue", "ref": "K3b", "date": "2026-11-01",
      "summary": "The binder changes the configured reservation-pod resources in place on every GPU reservation."},
     {"url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557", "kind": "pr", "ref": "K3b", "date": "2026-11-01",
@@ -139,7 +140,8 @@
               {"url": "https://github.com/dsx-ai-factory/run-ai/issues/3947#issuecomment-6843447475", "date": "2026-11-13", "note": "No re-test after all (seen only over a slow VPN path while cluster-redis had two copies); closed as not planned"}]},
     {"url": "https://github.com/dsx-ai-factory/run-ai/pull/5996", "kind": "pr", "ref": "R3", "date": "2026-11-25",
      "handled": {"at": "2026-12-03T09:38:59Z", "note": "Stock 'we are reviewing it'; backport of #3949, which Run:ai took over"},
-     "summary": "[release-3.0] backport of #3949: GPU fractions unavailable when the fractioning daemons have no target nodes (fixes #3941)."},
+     "summary": "[release-3.0] backport of #3949: GPU fractions unavailable when the fractioning daemons have no target nodes (fixes #3941).",
+     "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/pull/5996#issuecomment-7781918058", "date": "2026-12-16", "note": "Closed by us: #3949 was closed and Run:ai is taking the fix over"}]},
     {"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040", "kind": "pr", "ref": "R4", "date": "2026-12-16",
      "summary": "Cancel on step 2 of the New cluster flow: deletes a never-connected cluster created on step 1 and returns to the Clusters list; on a connected cluster or a failed delete, shows the error and stays on step 2 (fixes #3942).",
      "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#discussion_r4944793402", "date": "2026-12-16", "note": "CodeRabbit: fixed in 1c25d863 (org-unit refresh after a delete is best-effort in the store); the connect-between-read-and-delete race needs a server-side check, offered as a follow-up"}]}
