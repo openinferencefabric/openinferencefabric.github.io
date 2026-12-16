@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-16T18:45:25Z",
+ "generated": "2026-12-16T18:48:49Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -378,18 +378,17 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/5996": {
    "closed_reason": null,
-   "comments": 2,
-   "handled": "Stock 'we are reviewing it'; backport of #3949, which Run:ai took over",
+   "comments": 3,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-03T09:38:59Z",
-    "author": "camielRunai",
-    "url": "https://github.com/dsx-ai-factory/run-ai/pull/5996#issuecomment-7373999592"
+    "at": "2026-12-16T18:47:50Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/dsx-ai-factory/run-ai/pull/5996#issuecomment-7781918058"
    },
    "reply_waiting": false,
-   "state": "open",
+   "state": "closed",
    "title": "[release-3.0] go-operator: GPU fractions unavailable when the fractioning daemons have no target nodes",
-   "updated": "2026-12-03T09:38:59Z"
+   "updated": "2026-12-16T18:47:51Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/8040": {
    "closed_reason": null,
@@ -474,17 +473,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
    "closed_reason": null,
-   "comments": 1,
+   "comments": 2,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-16T18:30:58Z",
-    "author": "negz",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-7781446652"
+    "at": "2026-12-16T18:47:41Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-7781913667"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
-   "updated": "2026-12-16T18:30:58Z"
+   "updated": "2026-12-16T18:47:41Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557": {
    "closed_reason": null,
