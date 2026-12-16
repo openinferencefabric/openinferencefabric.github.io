@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-16T10:54:36Z",
+ "generated": "2026-12-16T11:24:10Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042"
  ],
@@ -362,7 +362,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "feat(frontend): cancel on the installation step of the New cluster flow",
-   "updated": "2026-12-16T10:53:49Z"
+   "updated": "2026-12-16T11:08:59Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/1544": {
    "closed_reason": null,
@@ -409,17 +409,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556": {
    "closed_reason": null,
-   "comments": 6,
+   "comments": 7,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-02T12:22:35Z",
-    "author": "enoodle",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7345244764"
+    "at": "2026-12-16T11:23:00Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7768889186"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "feat: GPU fractions on AMD GPU nodes (amd.com/gpu)",
-   "updated": "2026-12-02T12:22:35Z"
+   "updated": "2026-12-16T11:23:01Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/2593": {
    "closed_reason": "completed",
@@ -430,6 +430,16 @@
    "state": "closed",
    "title": "Topology: required level is never satisfied when all of a job's nodes share a domain below it (e.g. a one-node node pool)",
    "updated": "2026-11-16T14:01:14Z"
+  },
+  "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
+   "closed_reason": null,
+   "comments": 0,
+   "labels": [],
+   "last_comment": null,
+   "reply_waiting": false,
+   "state": "open",
+   "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
+   "updated": "2026-12-16T11:22:59Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557": {
    "closed_reason": null,
