@@ -1,20 +1,12 @@
 {
  "failed": [
   "https://github.com/ROCm/device-metrics-exporter/issues/722",
-  "https://github.com/ROCm/gpu-operator/issues/679",
-  "https://github.com/ROCm/rocm-systems/issues/14860",
-  "https://github.com/ROCm/rocm-systems/issues/14861",
-  "https://github.com/ai-dynamo/dynamo/pull/12537",
   "https://github.com/ai-dynamo/dynamo/pull/21033",
   "https://github.com/dsx-ai-factory/run-ai/discussions/4103",
   "https://github.com/dsx-ai-factory/run-ai/discussions/5023",
   "https://github.com/dsx-ai-factory/run-ai/issues/3939",
   "https://github.com/dsx-ai-factory/run-ai/issues/3940",
-  "https://github.com/dsx-ai-factory/run-ai/issues/3941",
-  "https://github.com/dsx-ai-factory/run-ai/issues/3942",
   "https://github.com/dsx-ai-factory/run-ai/issues/3943",
-  "https://github.com/dsx-ai-factory/run-ai/issues/3944",
-  "https://github.com/dsx-ai-factory/run-ai/issues/3945",
   "https://github.com/dsx-ai-factory/run-ai/issues/3946",
   "https://github.com/dsx-ai-factory/run-ai/issues/3947",
   "https://github.com/dsx-ai-factory/run-ai/issues/4274",
@@ -24,21 +16,278 @@
   "https://github.com/dsx-ai-factory/run-ai/pull/5996",
   "https://github.com/dsx-ai-factory/run-ai/pull/8040",
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/1544",
-  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2554",
-  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2555",
-  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556",
-  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2593",
-  "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015",
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557",
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2594",
-  "https://github.com/kai-scheduler/KAI-Scheduler/pull/2765",
-  "https://github.com/kai-scheduler/KAI-Scheduler/pull/2766",
-  "https://github.com/kai-scheduler/gpu-fractioning/issues/173",
-  "https://github.com/kai-scheduler/gpu-fractioning/pull/175",
-  "https://github.com/kubernetes-sigs/kwok/issues/1802",
-  "https://github.com/kubernetes-sigs/kwok/pull/1808"
+  "https://github.com/kai-scheduler/KAI-Scheduler/pull/2765"
  ],
- "generated": "2026-12-16T17:49:47Z",
+ "generated": "2026-12-16T17:50:45Z",
  "new": [],
- "threads": {}
+ "threads": {
+  "https://github.com/ROCm/gpu-operator/issues/679": {
+   "closed_reason": null,
+   "comments": 0,
+   "labels": [],
+   "last_comment": null,
+   "reply_waiting": false,
+   "state": "open",
+   "title": "[Feature] Topology labels for scale-up domains: xGMI hive (MI300/MI350 series) and UALink domain (Helios), partition capabilities, DRA attributes",
+   "updated": "2026-11-05T23:46:39Z"
+  },
+  "https://github.com/ROCm/rocm-systems/issues/14860": {
+   "closed_reason": null,
+   "comments": 4,
+   "labels": [
+    "status: assessed"
+   ],
+   "last_comment": {
+    "at": "2026-12-05T15:20:56Z",
+    "author": "nigelhutch",
+    "url": "https://github.com/ROCm/rocm-systems/issues/14860#issuecomment-7440339696"
+   },
+   "reply_waiting": true,
+   "state": "open",
+   "title": "[Feature]: hipMemGetInfo and the HSA memory pool size ignore the cgroup dmem.max VRAM limit",
+   "updated": "2026-12-05T23:04:12Z"
+  },
+  "https://github.com/ROCm/rocm-systems/issues/14861": {
+   "closed_reason": null,
+   "comments": 0,
+   "labels": [],
+   "last_comment": null,
+   "reply_waiting": false,
+   "state": "open",
+   "title": "[Feature]: Per-process compute busy time for KFD queues (per-container GPU utilization)",
+   "updated": "2026-11-02T20:56:26Z"
+  },
+  "https://github.com/ai-dynamo/dynamo/pull/12537": {
+   "closed_reason": null,
+   "comments": 6,
+   "labels": [
+    "external-contribution",
+    "size/L",
+    "feat",
+    "Stale",
+    "container"
+   ],
+   "last_comment": {
+    "at": "2026-12-16T13:00:55Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/ai-dynamo/dynamo/pull/12537#issuecomment-7771493660"
+   },
+   "reply_waiting": false,
+   "state": "closed",
+   "title": "feat(container): add rocm device for vllm and sglang",
+   "updated": "2026-12-16T13:00:55Z"
+  },
+  "https://github.com/dsx-ai-factory/run-ai/issues/3941": {
+   "closed_reason": "duplicate",
+   "comments": 2,
+   "labels": [
+    "bug",
+    "issue/approved",
+    "community",
+    "team/infra"
+   ],
+   "last_comment": {
+    "at": "2026-11-25T08:02:11Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3941#issuecomment-7156531519"
+   },
+   "reply_waiting": false,
+   "state": "closed",
+   "title": "[bug] GPU nodes counted as not ready when GPU fractioning has no target nodes",
+   "updated": "2026-12-07T11:28:53Z"
+  },
+  "https://github.com/dsx-ai-factory/run-ai/issues/3942": {
+   "closed_reason": "reopened",
+   "comments": 13,
+   "labels": [
+    "area/installation",
+    "issue/approved",
+    "community",
+    "team/infra"
+   ],
+   "last_comment": {
+    "at": "2026-12-16T10:25:33Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-7767320413"
+   },
+   "reply_waiting": false,
+   "state": "open",
+   "title": "[feature] A setting to replace the New cluster wizard when clusters are installed by other tooling",
+   "updated": "2026-12-16T10:25:33Z"
+  },
+  "https://github.com/dsx-ai-factory/run-ai/issues/3944": {
+   "closed_reason": "completed",
+   "comments": 2,
+   "labels": [
+    "bug",
+    "area/org-management",
+    "issue/approved",
+    "community"
+   ],
+   "last_comment": {
+    "at": "2026-11-11T17:17:56Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3944#issuecomment-6802448253"
+   },
+   "reply_waiting": false,
+   "state": "closed",
+   "title": "[bug] GET /api/v1/org-unit/departments omits defaultNodePools and description",
+   "updated": "2026-11-11T17:17:56Z"
+  },
+  "https://github.com/dsx-ai-factory/run-ai/issues/3945": {
+   "closed_reason": "completed",
+   "comments": 1,
+   "labels": [
+    "enhancement",
+    "area/resource-management",
+    "community",
+    "team/platform"
+   ],
+   "last_comment": {
+    "at": "2026-11-26T13:50:12Z",
+    "author": "camielRunai",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3945#issuecomment-7193904245"
+   },
+   "reply_waiting": true,
+   "state": "closed",
+   "title": "[feature] Default node pool order: GPU pools first, or a cluster-level default",
+   "updated": "2026-11-26T13:50:15Z"
+  },
+  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2554": {
+   "closed_reason": "completed",
+   "comments": 0,
+   "labels": [],
+   "last_comment": null,
+   "reply_waiting": false,
+   "state": "closed",
+   "title": "Binder modifies the configured reservation-pod resources on every GPU reservation",
+   "updated": "2026-11-16T10:34:16Z"
+  },
+  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2555": {
+   "closed_reason": "not_planned",
+   "comments": 5,
+   "labels": [],
+   "last_comment": {
+    "at": "2026-11-18T19:15:29Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2555#issuecomment-6988896165"
+   },
+   "reply_waiting": false,
+   "state": "closed",
+   "title": "Fraction pods get runtimeClassName nvidia even when they can only run on AMD GPU nodes",
+   "updated": "2026-11-18T19:15:29Z"
+  },
+  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556": {
+   "closed_reason": null,
+   "comments": 7,
+   "labels": [],
+   "last_comment": {
+    "at": "2026-12-16T11:23:00Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7768889186"
+   },
+   "reply_waiting": false,
+   "state": "open",
+   "title": "feat: GPU fractions on AMD GPU nodes (amd.com/gpu)",
+   "updated": "2026-12-16T11:23:01Z"
+  },
+  "https://github.com/kai-scheduler/KAI-Scheduler/issues/2593": {
+   "closed_reason": "completed",
+   "comments": 0,
+   "labels": [],
+   "last_comment": null,
+   "reply_waiting": false,
+   "state": "closed",
+   "title": "Topology: required level is never satisfied when all of a job's nodes share a domain below it (e.g. a one-node node pool)",
+   "updated": "2026-11-16T14:01:14Z"
+  },
+  "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
+   "closed_reason": null,
+   "comments": 0,
+   "labels": [],
+   "last_comment": null,
+   "reply_waiting": false,
+   "state": "open",
+   "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
+   "updated": "2026-12-16T11:22:59Z"
+  },
+  "https://github.com/kai-scheduler/KAI-Scheduler/pull/2766": {
+   "closed_reason": null,
+   "comments": 1,
+   "labels": [],
+   "last_comment": {
+    "at": "2026-12-06T09:31:26Z",
+    "author": "KaiPilotBot",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2766#issuecomment-7455176419"
+   },
+   "reply_waiting": true,
+   "state": "merged",
+   "title": "fix(binder): do not modify the configured reservation pod resources",
+   "updated": "2026-12-06T09:31:26Z"
+  },
+  "https://github.com/kai-scheduler/gpu-fractioning/issues/173": {
+   "closed_reason": "completed",
+   "comments": 1,
+   "labels": [],
+   "last_comment": {
+    "at": "2026-11-03T19:43:20Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/gpu-fractioning/issues/173#issuecomment-6613757949"
+   },
+   "reply_waiting": false,
+   "state": "closed",
+   "title": "[Feature]: AMD GPU backend for fractiond \u2014 hard VRAM cap with the Linux dmem cgroup",
+   "updated": "2026-12-06T09:01:09Z"
+  },
+  "https://github.com/kai-scheduler/gpu-fractioning/pull/175": {
+   "closed_reason": null,
+   "comments": 6,
+   "labels": [],
+   "last_comment": {
+    "at": "2026-11-30T07:20:30Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/gpu-fractioning/pull/175#issuecomment-7271623420"
+   },
+   "reply_waiting": false,
+   "state": "merged",
+   "title": "feat(fractiond): limit AMD GPU memory with the dmem cgroup",
+   "updated": "2026-11-30T12:47:50Z"
+  },
+  "https://github.com/kubernetes-sigs/kwok/issues/1802": {
+   "closed_reason": null,
+   "comments": 2,
+   "labels": [],
+   "last_comment": {
+    "at": "2026-11-11T17:17:52Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kubernetes-sigs/kwok/issues/1802#issuecomment-6802446459"
+   },
+   "reply_waiting": false,
+   "state": "open",
+   "title": "Docs example: simulated AMD Instinct GPU nodes (MI300 series, Helios rack), next to the NVIDIA GPU node example",
+   "updated": "2026-11-11T17:17:52Z"
+  },
+  "https://github.com/kubernetes-sigs/kwok/pull/1808": {
+   "closed_reason": null,
+   "comments": 8,
+   "labels": [
+    "ok-to-test",
+    "kind/documentation",
+    "cncf-cla: yes",
+    "release-note-none",
+    "size/L"
+   ],
+   "last_comment": {
+    "at": "2026-11-18T19:17:13Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kubernetes-sigs/kwok/pull/1808#issuecomment-6988941651"
+   },
+   "reply_waiting": false,
+   "state": "open",
+   "title": "docs: add AMD GPU nodes example",
+   "updated": "2026-11-18T19:17:13Z"
+  }
+ }
 }
