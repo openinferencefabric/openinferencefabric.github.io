@@ -36,8 +36,11 @@
       {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-6560342620", "date": "2026-11-01", "note": "Lab measurements: soft memory isolation, 23 GiB taken from a 22.5 GiB share"},
       {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-6598391590", "date": "2026-11-03", "note": "Update: isolation can be hard with the dmem cgroup; links gpu-fractioning#173"},
       {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-6639255329", "date": "2026-11-04", "note": "The scheduler cannot size GPU-memory fractions on AMD nodes (reads only nvidia.com/gpu.memory); oif's one-function fix reads beta.amd.com/gpu.vram as the pod-group controller does; lab evidence from T-140"},
-      {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7156540210", "date": "2026-11-25", "note": "Answer to 'why not DRA?': agreed; proposed dmem enforcement in AMD's DRA driver, fractional DRA accounting in KAI, keep the NRI/reservation-pod path out of KAI"}
+      {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7156540210", "date": "2026-11-25", "note": "Answer to 'why not DRA?': agreed; proposed dmem enforcement in AMD's DRA driver, fractional DRA accounting in KAI, keep the NRI/reservation-pod path out of KAI"},
+      {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2556#issuecomment-7768889186", "date": "2026-12-16", "note": "Links the design issue #3015 (enoodle agreed 2026-12-02); this issue stays the tracker for AMD sharing through DRA"}
      ]},
+    {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015", "kind": "issue", "ref": "K11", "date": "2026-12-16",
+     "summary": "Design: fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075). Today the queue is charged a whole GPU per share, and the node counts shares of one GPU as one device; proposes consumed/capacity per share, 1 GPU while pending (as #2951), shares keyed by shareID."},
     {"url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/2554", "kind": "issue", "ref": "K3b", "date": "2026-11-01",
      "summary": "The binder changes the configured reservation-pod resources in place on every GPU reservation."},
     {"url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557", "kind": "pr", "ref": "K3b", "date": "2026-11-01",
@@ -132,7 +135,8 @@
     {"url": "https://github.com/dsx-ai-factory/run-ai/pull/5996", "kind": "pr", "ref": "R3", "date": "2026-11-25",
      "summary": "[release-3.0] backport of #3949: GPU fractions unavailable when the fractioning daemons have no target nodes (fixes #3941)."},
     {"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040", "kind": "pr", "ref": "R4", "date": "2026-12-16",
-     "summary": "Cancel on step 2 of the New cluster flow: deletes a never-connected cluster created on step 1 and returns to the Clusters list; on a connected cluster or a failed delete, shows the error and stays on step 2 (fixes #3942)."}
+     "summary": "Cancel on step 2 of the New cluster flow: deletes a never-connected cluster created on step 1 and returns to the Clusters list; on a connected cluster or a failed delete, shows the error and stays on step 2 (fixes #3942).",
+     "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#discussion_r4944793402", "date": "2026-12-16", "note": "CodeRabbit: fixed in 1c25d863 (org-unit refresh after a delete is best-effort in the store); the connect-between-read-and-delete race needs a server-side check, offered as a follow-up"}]}
    ]
   },
   {
