@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-16T18:15:22Z",
+ "generated": "2026-12-16T18:45:25Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -125,7 +125,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "feat(container): add rocm device for vllm and sglang",
-   "updated": "2026-12-16T17:57:42Z"
+   "updated": "2026-12-16T18:25:50Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/discussions/4103": {
    "comments": 0,
@@ -166,6 +166,7 @@
   "https://github.com/dsx-ai-factory/run-ai/issues/3940": {
    "closed_reason": "duplicate",
    "comments": 4,
+   "handled": "Closed by the maintainers in favour of #6006 (custom icons mapped to images by exact match or regex); nothing to answer",
    "labels": [
     "enhancement",
     "area/workloads",
@@ -176,7 +177,7 @@
     "author": "camielRunai",
     "url": "https://github.com/dsx-ai-factory/run-ai/issues/3940#issuecomment-7193600933"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "closed",
    "title": "[feature] Show an AMD icon for workloads on ROCm images",
    "updated": "2026-11-26T13:37:33Z"
@@ -279,6 +280,7 @@
   "https://github.com/dsx-ai-factory/run-ai/issues/3946": {
    "closed_reason": "completed",
    "comments": 4,
+   "handled": "Closed by the maintainers: templates are vendor-neutral, amd.com/gpu works as an extendedResource; nothing to answer",
    "labels": [
     "enhancement",
     "area/workloads",
@@ -289,7 +291,7 @@
     "author": "camielRunai",
     "url": "https://github.com/dsx-ai-factory/run-ai/issues/3946#issuecomment-7193787858"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "closed",
    "title": "[feature] Sample workload templates for AMD GPUs (ROCm PyTorch training and Jupyter)",
    "updated": "2026-11-26T13:45:27Z"
@@ -348,13 +350,14 @@
   "https://github.com/dsx-ai-factory/run-ai/pull/3949": {
    "closed_reason": null,
    "comments": 6,
+   "handled": "Closed unmerged: kandelira found that NoTargetNodes on both daemons turns gpu-stack unavailable (cluster MissingPrerequisites) on a healthy NVIDIA stack; Run:ai takes the fix over",
    "labels": [],
    "last_comment": {
     "at": "2026-12-07T11:25:55Z",
     "author": "kandelira",
     "url": "https://github.com/dsx-ai-factory/run-ai/pull/3949#issuecomment-7480529416"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "closed",
    "title": "go-operator: report GPU fractions unavailable when the fractioning daemons have no target nodes",
    "updated": "2026-12-07T11:27:24Z"
@@ -376,13 +379,14 @@
   "https://github.com/dsx-ai-factory/run-ai/pull/5996": {
    "closed_reason": null,
    "comments": 2,
+   "handled": "Stock 'we are reviewing it'; backport of #3949, which Run:ai took over",
    "labels": [],
    "last_comment": {
     "at": "2026-12-03T09:38:59Z",
     "author": "camielRunai",
     "url": "https://github.com/dsx-ai-factory/run-ai/pull/5996#issuecomment-7373999592"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "[release-3.0] go-operator: GPU fractions unavailable when the fractioning daemons have no target nodes",
    "updated": "2026-12-03T09:38:59Z"
@@ -470,13 +474,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
    "closed_reason": null,
-   "comments": 0,
+   "comments": 1,
    "labels": [],
-   "last_comment": null,
-   "reply_waiting": false,
+   "last_comment": {
+    "at": "2026-12-16T18:30:58Z",
+    "author": "negz",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-7781446652"
+   },
+   "reply_waiting": true,
    "state": "open",
    "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
-   "updated": "2026-12-16T11:22:59Z"
+   "updated": "2026-12-16T18:30:58Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557": {
    "closed_reason": null,
@@ -508,11 +516,11 @@
     "backport v0.19"
    ],
    "last_comment": {
-    "at": "2026-11-16T14:01:50Z",
-    "author": "KaiPilotBot",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2594#issuecomment-6918571914"
+    "at": "2026-11-16T05:29:52Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2594#issuecomment-6908218612"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "merged",
    "title": "fix(scheduler): honour a required topology level above the job's lowest common domain",
    "updated": "2026-11-16T14:01:50Z"
@@ -521,12 +529,8 @@
    "closed_reason": null,
    "comments": 1,
    "labels": [],
-   "last_comment": {
-    "at": "2026-12-06T09:31:03Z",
-    "author": "KaiPilotBot",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2765#issuecomment-7455171731"
-   },
-   "reply_waiting": true,
+   "last_comment": null,
+   "reply_waiting": false,
    "state": "merged",
    "title": "fix(binder): do not modify the configured reservation pod resources",
    "updated": "2026-12-06T09:31:03Z"
@@ -535,12 +539,8 @@
    "closed_reason": null,
    "comments": 1,
    "labels": [],
-   "last_comment": {
-    "at": "2026-12-06T09:31:26Z",
-    "author": "KaiPilotBot",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/pull/2766#issuecomment-7455176419"
-   },
-   "reply_waiting": true,
+   "last_comment": null,
+   "reply_waiting": false,
    "state": "merged",
    "title": "fix(binder): do not modify the configured reservation pod resources",
    "updated": "2026-12-06T09:31:26Z"
