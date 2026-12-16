@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "upstream")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OWN_ORGS = ("openinferencefabric", "manmohanbrahma")
-BOTS = re.compile(r"(\[bot\]$|^coderabbitai|^dependabot|^github-actions|^copilot|^netlify|^vercel|^codecov|^linux-foundation-easycla)", re.I)
+BOTS = re.compile(r"(\[bot\]$|^coderabbitai|^dependabot|^github-actions|^copilot|^netlify|^vercel|^codecov|^linux-foundation-easycla|^kaipilotbot$)", re.I)
 
 
 def api(path, body=None):
@@ -97,9 +97,15 @@ def main():
     me, since = contrib["author"], contrib["since"]
     known = {t["url"] for p in contrib["projects"] for t in p["threads"]}
     status, failed = {}, []
+    handled = {t["url"]: t["handled"] for p in contrib["projects"] for t in p["threads"] if t.get("handled")}
     for url in sorted(known):
         try:
             status[url] = thread_status(url, me)
+            # "handled": the last outside comment was read and needs no answer from us. A later comment flags it again.
+            last = status[url]["last_comment"]
+            if url in handled and status[url]["reply_waiting"] and last["at"] <= handled[url]["at"]:
+                status[url]["reply_waiting"] = False
+                status[url]["handled"] = handled[url]["note"]
         except Exception as e:  # keep going: one deleted or renamed thread must not stop the refresh
             failed.append(url)
             print(f"warning: {url}: {e}", file=sys.stderr)
