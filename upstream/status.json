@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-17T10:43:17Z",
+ "generated": "2026-12-17T11:45:36Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -126,7 +126,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "feat(container): add rocm device for vllm and sglang",
-   "updated": "2026-12-17T10:40:15Z"
+   "updated": "2026-12-17T10:54:50Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/discussions/4103": {
    "comments": 0,
