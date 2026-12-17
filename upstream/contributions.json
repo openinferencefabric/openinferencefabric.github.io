@@ -197,7 +197,9 @@
               {"url": "https://github.com/ai-dynamo/dynamo/pull/12537#issuecomment-7771493660", "date": "2026-12-16", "note": "Second request to the ops code owners: main moved ~900 commits; porting onto current main and testing on the W7900, then opening a new PR from the OIF fork that credits the author, unless they prefer a reopen"}]},
     {"url": "https://github.com/ai-dynamo/dynamo/pull/21033", "kind": "pr", "ref": "D2", "date": "2026-12-16",
      "summary": "ROCm device for the vLLM and SGLang container builds, ported onto current main (supersedes #12537, author's commit kept) and moved to vLLM 0.35.0, SGLang 1.0.0 and NIXL 1.5.2 with UCX. Built and served Qwen3-0.6B on a Radeon PRO W7900 (gfx1100); CUDA renders unchanged.",
-     "links": [{"label": "issue #21030", "url": "https://github.com/ai-dynamo/dynamo/issues/21030"}, {"label": "fork branch", "url": "https://github.com/openinferencefabric/dynamo/tree/rocm-main"}]}
+     "links": [{"label": "issue #21030", "url": "https://github.com/ai-dynamo/dynamo/issues/21030"}, {"label": "fork branch", "url": "https://github.com/openinferencefabric/dynamo/tree/rocm-main"}],
+     "ours": [{"url": "https://github.com/ai-dynamo/dynamo/pull/21033#discussion_r4960821078", "date": "2026-12-17", "note": "Review bot: run.sh --device=rocm added in ab614e6 (/dev/kfd, /dev/dri, host video and render groups); checked on the W7900 as a non-root user"},
+              {"url": "https://github.com/ai-dynamo/dynamo/pull/21033#discussion_r4960821565", "date": "2026-12-17", "note": "Review bot: kept the ROCm NIXL copy comment, which mirrors the XPU one"}]}
    ]
   }
  ]

@@ -192,7 +192,7 @@ li[data-status="later"] .dot, li[data-status="next"] .dot { background: transpar
   <main class="projects" id="projects"></main>
 
   <div class="foot">
-    <p>Status as of 15 November 2026, taken from the project's task list. Every "done" item passed its own test on real GPUs: a lab of five virtual machines (three control-plane nodes, one NVIDIA RTX A6000 worker, one AMD Radeon PRO W7900 worker), and now a single server with both GPUs.</p>
+    <p>Status as of 17 December 2026, taken from the project's task list. Every "done" item passed its own test on real GPUs: a lab of five virtual machines (three control-plane nodes, one NVIDIA RTX A6000 worker, one AMD Radeon PRO W7900 worker), and now a single server with both GPUs.</p>
     <p>Source, install guides and the full task list: <a href="https://github.com/openinferencefabric/oif" target="_blank" rel="noopener">github.com/openinferencefabric/oif</a>. Contributions to the projects OIF builds on: <a href="../upstream/">upstream tracker</a>. <a href="../">Home</a>.</p>
   </div>
 </div>
@@ -225,7 +225,7 @@ const P = [
           ["done", "T-107", "Clean uninstall", "install, uninstall and reinstall leave no trace on the host"],
           ["done", "T-108", "NVIDIA GPU fractions", "half a GPU per workload through Run:ai"]
         ] },
-      { name: "Add AMD GPUs", when: "Oct – Nov 2026", sum: "The same cluster schedules AMD GPUs next to NVIDIA's.",
+      { name: "Add AMD GPUs", when: "Oct – Dec 2026", sum: "The same cluster schedules AMD GPUs next to NVIDIA's.",
         why: "Run:ai and KAI are NVIDIA-first. OIF adds the AMD GPU Operator and small, tested patches so AMD GPUs count in quotas, show in the UI and can be shared.",
         hl: "A pod on a server with both GPUs must only land where its own vendor's GPU is free. The scheduler fix (KAI patch 0006) has unit tests; its proof on real hardware is running now.",
         tasks: [
@@ -236,11 +236,12 @@ const P = [
           ["done", "T-114", "Both vendors on the same panels", "Fleet dashboard"],
           ["done", "T-115", "Run:ai shows AMD GPUs", "patched cluster-sync, operator and web UI"],
           ["done", "T-116", "Vendor-aware placement on a mixed server", "proven on a server with both GPUs: a pod never gets the other vendor's free GPU"],
-          ["done", "T-142", "AMD memory cap, upstream review", "changes made and posted; waiting on the maintainer"],
+          ["done", "T-142", "AMD memory cap, upstream", "merged in KAI's gpu-fractioning #175"],
           ["done", "T-143", "Driver survives kernel updates", "NVIDIA modules follow the newest kernel"],
-          ["done", "T-144", "Dead code removed", "audit after the coding guidelines were tightened"]
+          ["done", "T-144", "Dead code removed", "audit after the coding guidelines were tightened"],
+          ["doing", "T-146", "Run:ai maintainers' answers", "AMD metrics without a Run:ai change, one cluster-wide pool order, ROCm templates"]
         ] },
-      { name: "Multi-node hybrid cluster", when: "Oct – Nov 2026", sum: "Production shape: one vendor per server, highly available control plane.",
+      { name: "Multi-node hybrid cluster", when: "Oct – Dec 2026", sum: "Production shape: one vendor per server, highly available control plane.",
         why: "Real fleets have NVIDIA servers and AMD servers. OIF installs across nodes over SSH, survives losing a control-plane node, and keeps every job on one vendor.",
         hl: "A control-plane node was powered off with nobody acting: workloads, quotas and dashboards kept working.",
         tasks: [
@@ -256,6 +257,7 @@ const P = [
           ["done", "T-127", "AMD fractions in the UI", "templates and a usable form"],
           ["done", "S-8", "Kernel VRAM cap for AMD", "Linux dmem cgroup stops a pod at its share"],
           ["done", "T-139", "Hard VRAM cap for AMD fractions", "fractiond with OIF's AMD backend"],
+          ["doing", "T-225", "VRAM cap on the container", "rebuilt from the merged upstream fractiond, so ROCm reports the capped size"],
           ["done", "T-128", "Hardening after external review", "failure paths, image refresh, lab checks"],
           ["done", "T-129", "Pinned to one vendor's pool", "webhook pins each GPU pod to its vendor"],
           ["done", "T-137", "Scheduling dashboard per pool", "quota and use per project and pool"],
@@ -283,7 +285,8 @@ const P = [
         why: "The final gate before tagging v0.1. It also covers the cases the lab could not: one server with both vendors.",
         hl: "First run found and fixed one bug (two controllers waited for a multi-node label); the install then finished, and a second install found nothing left to do.",
         tasks: [
-          ["doing", "T-901", "End-to-end test from a clean OS", "install, checks on the mixed server and a clean uninstall done; reinstall with an interrupted run next"],
+          ["done", "T-901", "End-to-end test from a clean OS", "install, checks on the mixed server and a clean uninstall"],
+          ["next", "T-904", "Interrupted install resumes", "kill an install mid-stage; the re-run picks up at that stage and finishes"],
           ["next", "T-902", "Guides with screenshots", "install and comparison guides on the guides site"],
           ["next", "T-903", "Tag v0.1.0", "after Project 1; v0.2.0 after Project 2"]
         ] }
@@ -307,14 +310,15 @@ const P = [
         hl: "On the W7900: 330 benchmark points, 0 request errors. Dynamo matched plain vLLM's throughput (Qwen3-8B 0.0%, Qwen3-0.6B +0.5% median).",
         tasks: [
           ["done", "S-1", "Dynamo on ROCm", "worker registers, chat works, AIPerf without errors"],
-          ["done", "T-211", "Dynamo vLLM image for ROCm", "vLLM 0.33.0, published to the project's registry"],
+          ["done", "T-211", "Dynamo vLLM image for ROCm", "published to the project's registry; proposed upstream in Dynamo #21033"],
           ["done", "B-1", "oif bench: Dynamo against plain vLLM", "HTML report with a noise verdict per point"],
-          ["next", "B-1a", "One benchmark per GPU", "a lock so two runs never collide"],
-          ["next", "S-5", "SGLang on the W7900", "proves whether SGLang's ROCm build serves on this GPU"],
-          ["next", "T-212", "Dynamo SGLang image for ROCm", "if S-5 passes"],
+          ["done", "B-1a", "One benchmark per GPU", "a lock so two runs never collide"],
+          ["done", "B-1b", "Where Dynamo's first token comes from", "the time-to-first-token gap traced to its source before any claim"],
+          ["done", "S-5", "SGLang on the W7900", "SGLang's ROCm build serves on this GPU"],
+          ["doing", "T-212", "Dynamo SGLang image for ROCm", "image built; in review"],
           ["next", "T-213", "Same model on the W7900 by model name", "one Dynamo frontend"],
           ["next", "T-214", "Same benchmark profiles on the W7900", ""],
-          ["later", "B-2", "Hardware configurations", "discover GPUs per node; CUDA and ROCm stacks side by side"],
+          ["doing", "B-2", "Hardware configurations", "one GPU per run on the W7900 and the A6000; CUDA and ROCm stacks side by side"],
           ["later", "B-3", "Workload catalogue", "prefill, decode, agentic coding, long documents, reasoning, chat"],
           ["later", "B-4", "Traffic-mix knee", "the highest rate that still meets latency targets"],
           ["later", "B-5", "Quality benchmarks", "accuracy suites through the same endpoint"],

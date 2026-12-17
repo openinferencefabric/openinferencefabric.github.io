@@ -147,14 +147,14 @@ td code, .mono { font-family: var(--mono); font-size: 14px; }
     <div class="layer"><b>Kubernetes</b><span>Upstream kubeadm Kubernetes 1.35, hardened, with a highly available control plane</span></div>
     <div class="layer"><b>GPUs</b><span>NVIDIA GPU Operator and AMD GPU Operator side by side, in separate servers or in one</span></div>
     <div class="layer"><b>Orchestration</b><span>Open-source NVIDIA Run:ai 3.0 with the KAI Scheduler: projects, quotas, node pools and fractional GPUs</span></div>
-    <div class="layer"><b>Serving</b><span>NVIDIA Dynamo with vLLM on both vendors (an OIF ROCm build for AMD), under Run:ai's quotas <span class="state">in progress</span></span></div>
+    <div class="layer"><b>Serving</b><span>NVIDIA Dynamo with vLLM on both vendors (OIF's ROCm build for AMD, proposed upstream in Dynamo #21033), under Run:ai's quotas <span class="state">in progress</span></span></div>
     <div class="layer"><b>Observability</b><span>Prometheus and Grafana dashboards that show both GPU vendors on one screen; AIPerf benchmarks</span></div>
   </div>
   <div class="stats">
     <div class="stat"><b>19</b><span>tested install and deployment guides</span></div>
     <div class="stat"><b>24</b><span>architecture decision records</span></div>
-    <div class="stat"><b>7</b><span>upstream pull requests</span></div>
-    <div class="stat"><b>20</b><span>upstream issues with lab evidence</span></div>
+    <div class="stat"><b>12</b><span>upstream pull requests, 5 merged</span></div>
+    <div class="stat"><b>22</b><span>upstream issues with lab evidence</span></div>
   </div>
 </div></section>
 
@@ -256,7 +256,7 @@ td code, .mono { font-family: var(--mono); font-size: 14px; }
 <section id="amd"><div class="wrap">
   <div class="eyebrow">03 · NVIDIA + AMD</div>
   <h2>NVIDIA and AMD in one Run:ai</h2>
-  <p class="lede">When NVIDIA open-sourced Run:ai in October 2026, its GPU inventory, interface and GPU fractions were built for NVIDIA. OIF adds AMD: GPUs in the node inventory, a node pool and quota per vendor so a CUDA job never lands on an AMD GPU, and fractional AMD GPUs. Two workloads can share one Radeon Pro W7900 at half a GPU each, with soft memory isolation for trusted teams.</p>
+  <p class="lede">When NVIDIA open-sourced Run:ai in October 2026, its GPU inventory, interface and GPU fractions were built for NVIDIA. OIF adds AMD: GPUs in the node inventory, a node pool and quota per vendor so a CUDA job never lands on an AMD GPU, and fractional AMD GPUs. Two workloads can share one Radeon Pro W7900 at half a GPU each, and the Linux dmem cgroup caps each one at its share of VRAM. That cap is now merged upstream in KAI's fractiond.</p>
   <div class="shots">
     <figure><img src="img/03-form.png" alt="Run:ai form asking for half an AMD GPU in node pool amd" loading="lazy" width="1080" height="1350"><figcaption>Ask for half an AMD GPU in the usual Run:ai form.</figcaption></figure>
     <figure><img src="img/04-workloads.png" alt="Two Run:ai workloads at 0.5 GPU each on one AMD Radeon Pro W7900" loading="lazy" width="1080" height="1350"><figcaption>Two jobs share one W7900 at 0.5 GPU each.</figcaption></figure>
@@ -267,23 +267,24 @@ td code, .mono { font-family: var(--mono); font-size: 14px; }
 <section id="roadmap"><div class="wrap">
   <div class="eyebrow">04 · Roadmap</div>
   <h2>What is built, what comes next</h2>
-  <p class="lede">The orchestration platform is built and tested: Run:ai on NVIDIA and AMD, a highly available multi-node cluster, and jobs that ask for GPUs without naming a vendor. Now: the v0.1 test on a clean server with both GPUs. Next: serving with Dynamo on both vendors, compared fairly, then one AI gateway with keys and budgets per team.</p>
+  <p class="lede">The orchestration platform is built and tested: Run:ai on NVIDIA and AMD, a highly available multi-node cluster, and jobs that ask for GPUs without naming a vendor. The v0.1 test on a clean server with both GPUs has passed; an interrupted-install test remains. Now: serving with Dynamo on both vendors, with OIF's ROCm build proposed to Dynamo upstream, and benchmarks that compare them fairly. Next: one AI gateway with keys and budgets per team.</p>
   <p style="margin-top:16px"><a class="btn" href="roadmap/">See the roadmap →</a></p>
 </div></section>
 
 <section id="upstream"><div class="wrap">
   <div class="eyebrow">05 · Upstream work</div>
   <h2>Work goes back to the projects we build on</h2>
-  <p class="lede">OIF patches are proposed upstream with lab evidence, so everyone running Run:ai, the KAI Scheduler or ROCm benefits. Every issue, pull request, discussion and comment, with live status, is on the <a href="upstream/">upstream tracker</a>; the plan behind them is in <a href="https://github.com/openinferencefabric/oif/blob/main/docs/UPSTREAM.md">UPSTREAM.md</a>.</p>
+  <p class="lede">OIF patches are proposed upstream with lab evidence, so everyone running Run:ai, the KAI Scheduler, Dynamo or ROCm benefits. Every issue, pull request, discussion and comment, with live status, is on the <a href="upstream/">upstream tracker</a>; the plan behind them is in <a href="https://github.com/openinferencefabric/oif/blob/main/docs/UPSTREAM.md">UPSTREAM.md</a>.</p>
   <div class="tbl"><table>
-    <thead><tr><th>Open pull request</th><th>Change</th><th>State</th></tr></thead>
+    <thead><tr><th>Pull request</th><th>Change</th><th>State</th></tr></thead>
     <tbody>
-      <tr><td><a href="https://github.com/kai-scheduler/KAI-Scheduler/pull/2594">KAI #2594</a></td><td>scheduler: honour a required topology level above the job's lowest common domain</td><td><span class="state">open</span></td></tr>
-      <tr><td><a href="https://github.com/kai-scheduler/KAI-Scheduler/pull/2557">KAI #2557</a></td><td>binder: do not modify the configured reservation pod resources</td><td><span class="state">open</span></td></tr>
-      <tr><td><a href="https://github.com/kai-scheduler/gpu-fractioning/pull/175">gpu-fractioning #175</a></td><td>fractiond: limit AMD GPU memory with the dmem cgroup</td><td><span class="state">open</span></td></tr>
-      <tr><td><a href="https://github.com/dsx-ai-factory/run-ai/pull/3949">run-ai #3949</a></td><td>go-operator: report GPU fractions unavailable when the daemons have no target nodes</td><td><span class="state">open</span></td></tr>
-      <tr><td><a href="https://github.com/dsx-ai-factory/run-ai/pull/3948">run-ai #3948</a></td><td>frontend: AMD icon for workloads on ROCm images</td><td><span class="state">open</span></td></tr>
+      <tr><td><a href="https://github.com/ai-dynamo/dynamo/pull/21033">Dynamo #21033</a></td><td>container: ROCm builds of the vLLM and SGLang runtimes</td><td><span class="state">open</span></td></tr>
+      <tr><td><a href="https://github.com/dsx-ai-factory/run-ai/pull/3950">run-ai #3950</a></td><td>cluster-sync: count AMD GPUs (amd.com/gpu) in the node inventory</td><td><span class="state">open</span></td></tr>
+      <tr><td><a href="https://github.com/dsx-ai-factory/run-ai/pull/8040">run-ai #8040</a></td><td>frontend: cancel on the installation step of the New cluster flow</td><td><span class="state">open</span></td></tr>
       <tr><td><a href="https://github.com/kubernetes-sigs/kwok/pull/1808">kwok #1808</a></td><td>docs: an AMD GPU nodes example</td><td><span class="state">open</span></td></tr>
+      <tr><td><a href="https://github.com/kai-scheduler/gpu-fractioning/pull/175">gpu-fractioning #175</a></td><td>fractiond: limit AMD GPU memory with the dmem cgroup</td><td><span class="state">merged</span></td></tr>
+      <tr><td><a href="https://github.com/kai-scheduler/KAI-Scheduler/pull/2594">KAI #2594</a></td><td>scheduler: honour a required topology level above the job's lowest common domain</td><td><span class="state">merged</span></td></tr>
+      <tr><td><a href="https://github.com/kai-scheduler/KAI-Scheduler/pull/2557">KAI #2557</a></td><td>binder: do not modify the configured reservation pod resources (with backports #2765, #2766)</td><td><span class="state">merged</span></td></tr>
     </tbody>
   </table></div>
   <p style="margin-top:16px"><a class="btn" href="upstream/">All upstream contributions →</a></p>
