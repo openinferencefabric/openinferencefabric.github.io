@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-17T10:09:22Z",
+ "generated": "2026-12-17T10:43:17Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -116,6 +116,7 @@
    "closed_reason": null,
    "comments": 3,
    "labels": [
+    "documentation",
     "external-contribution",
     "size/L",
     "feat",
@@ -125,7 +126,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "feat(container): add rocm device for vllm and sglang",
-   "updated": "2026-12-16T18:25:50Z"
+   "updated": "2026-12-17T10:40:15Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/discussions/4103": {
    "comments": 0,
@@ -402,7 +403,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "feat(frontend): cancel on the installation step of the New cluster flow",
-   "updated": "2026-12-17T10:08:26Z"
+   "updated": "2026-12-17T10:14:04Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/1544": {
    "closed_reason": null,
