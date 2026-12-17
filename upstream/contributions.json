@@ -144,7 +144,8 @@
      "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/pull/5996#issuecomment-7781918058", "date": "2026-12-16", "note": "Closed by us: #3949 was closed and Run:ai is taking the fix over"}]},
     {"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040", "kind": "pr", "ref": "R4", "date": "2026-12-16",
      "summary": "Cancel on step 2 of the New cluster flow: deletes a never-connected cluster created on step 1 and returns to the Clusters list; on a connected cluster or a failed delete, shows the error and stays on step 2 (fixes #3942).",
-     "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#discussion_r4944793402", "date": "2026-12-16", "note": "CodeRabbit: fixed in 1c25d863 (org-unit refresh after a delete is best-effort in the store); the connect-between-read-and-delete race needs a server-side check, offered as a follow-up"}]}
+     "ours": [{"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#discussion_r4944793402", "date": "2026-12-16", "note": "CodeRabbit: fixed in 1c25d863 (org-unit refresh after a delete is best-effort in the store); the connect-between-read-and-delete race needs a server-side check, offered as a follow-up"},
+              {"url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#issuecomment-7802450067", "date": "2026-12-17", "note": "Rebased on main after #7533 (guided installation) at ishaiboro's request; Cancel checked against the new installation step; tests, typecheck and Prettier pass"}]}
    ]
   },
   {
