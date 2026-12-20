@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-18T13:30:06Z",
+ "generated": "2026-12-20T10:54:50Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -219,7 +219,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "[feature] A setting to replace the New cluster wizard when clusters are installed by other tooling",
-   "updated": "2026-12-16T10:25:33Z"
+   "updated": "2026-12-20T09:00:43Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3943": {
    "closed_reason": "completed",
@@ -393,17 +393,19 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/8040": {
    "closed_reason": null,
-   "comments": 3,
-   "labels": [],
+   "comments": 5,
+   "labels": [
+    "pipeline/passed"
+   ],
    "last_comment": {
-    "at": "2026-12-17T10:08:04Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#issuecomment-7802450067"
+    "at": "2026-12-20T07:50:31Z",
+    "author": "ishaiboro",
+    "url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#issuecomment-7882889079"
    },
-   "reply_waiting": false,
-   "state": "open",
+   "reply_waiting": true,
+   "state": "merged",
    "title": "feat(frontend): cancel on the installation step of the New cluster flow",
-   "updated": "2026-12-17T10:14:04Z"
+   "updated": "2026-12-20T08:35:55Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/1544": {
    "closed_reason": null,
