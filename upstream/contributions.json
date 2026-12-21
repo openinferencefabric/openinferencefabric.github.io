@@ -201,7 +201,8 @@
      "summary": "ROCm device for the vLLM and SGLang container builds, ported onto current main (supersedes #12537, author's commit kept) and moved to vLLM 0.35.0, SGLang 1.0.0 and NIXL 1.5.2 with UCX. Built and served Qwen3-0.6B on a Radeon PRO W7900 (gfx1100); CUDA renders unchanged.",
      "links": [{"label": "issue #21030", "url": "https://github.com/ai-dynamo/dynamo/issues/21030"}, {"label": "fork branch", "url": "https://github.com/openinferencefabric/dynamo/tree/rocm-main"}],
      "ours": [{"url": "https://github.com/ai-dynamo/dynamo/pull/21033#discussion_r4960821078", "date": "2026-12-17", "note": "Review bot: run.sh --device=rocm added in ab614e6 (/dev/kfd, /dev/dri, host video and render groups); checked on the W7900 as a non-root user"},
-              {"url": "https://github.com/ai-dynamo/dynamo/pull/21033#discussion_r4960821565", "date": "2026-12-17", "note": "Review bot: kept the ROCm NIXL copy comment, which mirrors the XPU one"}]}
+              {"url": "https://github.com/ai-dynamo/dynamo/pull/21033#discussion_r4960821565", "date": "2026-12-17", "note": "Review bot: kept the ROCm NIXL copy comment, which mirrors the XPU one"},
+              {"url": "https://github.com/ai-dynamo/dynamo/pull/21033#issuecomment-7902236739", "date": "2026-12-21", "note": "Point-by-point reply to the review. NIXL v1.5.2 does lack ROCM_IPC_MIN_ZCOPY, confirming the reviewer, but the suggested pin is the wrong commit - it is nixl#2560, a different fix - so proposed v1.6.0 instead and raised the nixl-sys coupling in lib/memory/Cargo.toml that CUDA, XPU and CPU share. Confirmed the --gpus none bug and flagged the identical pre-existing bug in the xpu branch above it. Noted that no CI job can catch the base-image NIXL question, because every ROCm check skips."}]}
    ]
   }
  ]
