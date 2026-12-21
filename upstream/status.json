@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-21T06:50:31Z",
+ "generated": "2026-12-21T08:22:08Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -114,7 +114,7 @@
   },
   "https://github.com/ai-dynamo/dynamo/pull/21033": {
    "closed_reason": null,
-   "comments": 4,
+   "comments": 5,
    "labels": [
     "documentation",
     "external-contribution",
@@ -123,14 +123,14 @@
     "container"
    ],
    "last_comment": {
-    "at": "2026-12-21T05:08:14Z",
+    "at": "2026-12-21T08:20:48Z",
     "author": "manmohanbrahma",
-    "url": "https://github.com/ai-dynamo/dynamo/pull/21033#issuecomment-7902236739"
+    "url": "https://github.com/ai-dynamo/dynamo/pull/21033#issuecomment-7906060404"
    },
    "reply_waiting": false,
    "state": "open",
    "title": "feat(container): add rocm device for vllm and sglang",
-   "updated": "2026-12-21T05:08:15Z"
+   "updated": "2026-12-21T08:20:48Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/discussions/4103": {
    "comments": 0,
