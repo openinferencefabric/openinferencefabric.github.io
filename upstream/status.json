@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-21T08:22:08Z",
+ "generated": "2026-12-22T12:47:30Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -207,8 +207,8 @@
    "updated": "2026-12-07T11:28:53Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3942": {
-   "closed_reason": "completed",
-   "comments": 13,
+   "closed_reason": "reopened",
+   "comments": 14,
    "labels": [
     "area/installation",
     "issue/approved",
@@ -216,14 +216,14 @@
     "team/infra"
    ],
    "last_comment": {
-    "at": "2026-12-16T10:25:33Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-7767320413"
+    "at": "2026-12-22T08:01:40Z",
+    "author": "ishaiboro",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-7942423614"
    },
-   "reply_waiting": false,
-   "state": "closed",
+   "reply_waiting": true,
+   "state": "open",
    "title": "[feature] A setting to replace the New cluster wizard when clusters are installed by other tooling",
-   "updated": "2026-12-20T11:15:13Z"
+   "updated": "2026-12-22T08:02:47Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3943": {
    "closed_reason": "completed",
@@ -397,19 +397,19 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/pull/8040": {
    "closed_reason": null,
-   "comments": 5,
+   "comments": 6,
    "labels": [
     "pipeline/passed"
    ],
    "last_comment": {
-    "at": "2026-12-20T07:50:31Z",
+    "at": "2026-12-22T07:59:49Z",
     "author": "ishaiboro",
-    "url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#issuecomment-7882889079"
+    "url": "https://github.com/dsx-ai-factory/run-ai/pull/8040#issuecomment-7942365829"
    },
    "reply_waiting": true,
    "state": "merged",
    "title": "feat(frontend): cancel on the installation step of the New cluster flow",
-   "updated": "2026-12-20T08:35:55Z"
+   "updated": "2026-12-22T07:59:49Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/1544": {
    "closed_reason": null,
