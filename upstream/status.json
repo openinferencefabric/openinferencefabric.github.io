@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-22T12:47:30Z",
+ "generated": "2026-12-24T12:35:21Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -22,13 +22,17 @@
   },
   "https://github.com/ROCm/gpu-operator/issues/679": {
    "closed_reason": null,
-   "comments": 0,
+   "comments": 1,
    "labels": [],
-   "last_comment": null,
-   "reply_waiting": false,
+   "last_comment": {
+    "at": "2026-12-24T05:39:53Z",
+    "author": "zoroyihan7",
+    "url": "https://github.com/ROCm/gpu-operator/issues/679#issuecomment-8022292611"
+   },
+   "reply_waiting": true,
    "state": "open",
    "title": "[Feature] Topology labels for scale-up domains: xGMI hive (MI300/MI350 series) and UALink domain (Helios), partition capabilities, DRA attributes",
-   "updated": "2026-11-05T23:46:39Z"
+   "updated": "2026-12-24T05:39:53Z"
   },
   "https://github.com/ROCm/rocm-systems/issues/14860": {
    "closed_reason": null,
@@ -166,7 +170,7 @@
    "reply_waiting": false,
    "state": "open",
    "title": "[bug] cluster-sync: AMD GPUs missing from the node inventory (type, count) and from the Overview GPU total",
-   "updated": "2026-12-02T09:13:01Z"
+   "updated": "2026-12-23T14:32:13Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3940": {
    "closed_reason": "duplicate",
@@ -480,17 +484,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
    "closed_reason": null,
-   "comments": 4,
+   "comments": 5,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-18T13:28:36Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-7841784038"
+    "at": "2026-12-24T01:04:04Z",
+    "author": "YichenZhou113",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-8015452351"
    },
-   "reply_waiting": false,
+   "reply_waiting": true,
    "state": "open",
    "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
-   "updated": "2026-12-18T13:28:36Z"
+   "updated": "2026-12-24T01:04:04Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557": {
    "closed_reason": null,
