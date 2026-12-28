@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-28T18:05:07Z",
+ "generated": "2026-12-28T18:10:16Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -62,7 +62,7 @@
   },
   "https://github.com/ROCm/rocm-systems/pull/16042": {
    "closed_reason": null,
-   "comments": 10,
+   "comments": 11,
    "kind": "pr",
    "labels": [
     "project: rocr-runtime",
@@ -70,14 +70,14 @@
     "Not ready to Review"
    ],
    "last_comment": {
-    "at": "2026-12-28T16:53:51Z",
-    "author": "brianwitte",
-    "url": "https://github.com/ROCm/rocm-systems/pull/16042#issuecomment-8157582197"
+    "at": "2026-12-28T18:09:01Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/ROCm/rocm-systems/pull/16042#issuecomment-8159635112"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "fix(rocr): report the dmem cgroup VRAM cap as pool size and free memory",
-   "updated": "2026-12-28T16:53:51Z"
+   "updated": "2026-12-28T18:09:02Z"
   },
   "https://github.com/ai-dynamo/dynamo/issues/21030": {
    "closed_reason": null,
