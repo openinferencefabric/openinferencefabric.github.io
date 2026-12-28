@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-24T12:35:21Z",
+ "generated": "2026-12-28T15:11:35Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -22,17 +22,17 @@
   },
   "https://github.com/ROCm/gpu-operator/issues/679": {
    "closed_reason": null,
-   "comments": 1,
+   "comments": 2,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-24T05:39:53Z",
-    "author": "zoroyihan7",
-    "url": "https://github.com/ROCm/gpu-operator/issues/679#issuecomment-8022292611"
+    "at": "2026-12-28T15:10:07Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/ROCm/gpu-operator/issues/679#issuecomment-8154663028"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "[Feature] Topology labels for scale-up domains: xGMI hive (MI300/MI350 series) and UALink domain (Helios), partition capabilities, DRA attributes",
-   "updated": "2026-12-24T05:39:53Z"
+   "updated": "2026-12-28T15:10:07Z"
   },
   "https://github.com/ROCm/rocm-systems/issues/14860": {
    "closed_reason": null,
@@ -212,7 +212,7 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3942": {
    "closed_reason": "reopened",
-   "comments": 14,
+   "comments": 15,
    "labels": [
     "area/installation",
     "issue/approved",
@@ -220,14 +220,14 @@
     "team/infra"
    ],
    "last_comment": {
-    "at": "2026-12-22T08:01:40Z",
-    "author": "ishaiboro",
-    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-7942423614"
+    "at": "2026-12-28T15:10:09Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-8154663941"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "[feature] A setting to replace the New cluster wizard when clusters are installed by other tooling",
-   "updated": "2026-12-22T08:02:47Z"
+   "updated": "2026-12-28T15:10:09Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3943": {
    "closed_reason": "completed",
@@ -484,17 +484,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
    "closed_reason": null,
-   "comments": 5,
+   "comments": 6,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-24T01:04:04Z",
-    "author": "YichenZhou113",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-8015452351"
+    "at": "2026-12-28T15:10:05Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-8154662208"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
-   "updated": "2026-12-24T01:04:04Z"
+   "updated": "2026-12-28T15:10:05Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557": {
    "closed_reason": null,
