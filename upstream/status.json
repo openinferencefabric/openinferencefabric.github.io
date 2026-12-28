@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-28T15:11:35Z",
+ "generated": "2026-12-28T18:05:07Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -62,7 +62,7 @@
   },
   "https://github.com/ROCm/rocm-systems/pull/16042": {
    "closed_reason": null,
-   "comments": 9,
+   "comments": 10,
    "kind": "pr",
    "labels": [
     "project: rocr-runtime",
@@ -70,14 +70,14 @@
     "Not ready to Review"
    ],
    "last_comment": {
-    "at": "2026-12-16T18:52:16Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/ROCm/rocm-systems/pull/16042#issuecomment-7782037168"
+    "at": "2026-12-28T16:53:51Z",
+    "author": "brianwitte",
+    "url": "https://github.com/ROCm/rocm-systems/pull/16042#issuecomment-8157582197"
    },
-   "reply_waiting": false,
+   "reply_waiting": true,
    "state": "open",
    "title": "fix(rocr): report the dmem cgroup VRAM cap as pool size and free memory",
-   "updated": "2026-12-16T18:52:16Z"
+   "updated": "2026-12-28T16:53:51Z"
   },
   "https://github.com/ai-dynamo/dynamo/issues/21030": {
    "closed_reason": null,
@@ -118,7 +118,7 @@
   },
   "https://github.com/ai-dynamo/dynamo/pull/21033": {
    "closed_reason": null,
-   "comments": 5,
+   "comments": 6,
    "labels": [
     "documentation",
     "external-contribution",
@@ -127,14 +127,14 @@
     "container"
    ],
    "last_comment": {
-    "at": "2026-12-21T08:20:48Z",
+    "at": "2026-12-28T18:04:02Z",
     "author": "manmohanbrahma",
-    "url": "https://github.com/ai-dynamo/dynamo/pull/21033#issuecomment-7906060404"
+    "url": "https://github.com/ai-dynamo/dynamo/pull/21033#issuecomment-8159500227"
    },
    "reply_waiting": false,
    "state": "open",
    "title": "feat(container): add rocm device for vllm and sglang",
-   "updated": "2026-12-21T08:20:48Z"
+   "updated": "2026-12-28T18:04:02Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/discussions/4103": {
    "comments": 0,
@@ -484,17 +484,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
    "closed_reason": null,
-   "comments": 6,
+   "comments": 7,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-28T15:10:05Z",
-    "author": "manmohanbrahma",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-8154662208"
+    "at": "2026-12-28T16:54:30Z",
+    "author": "YichenZhou113",
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-8157600786"
    },
-   "reply_waiting": false,
+   "reply_waiting": true,
    "state": "open",
    "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
-   "updated": "2026-12-28T15:10:05Z"
+   "updated": "2026-12-28T16:54:30Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557": {
    "closed_reason": null,
