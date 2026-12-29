@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-28T18:10:16Z",
+ "generated": "2026-12-29T13:40:11Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -484,17 +484,17 @@
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015": {
    "closed_reason": null,
-   "comments": 7,
+   "comments": 8,
    "labels": [],
    "last_comment": {
-    "at": "2026-12-28T16:54:30Z",
+    "at": "2026-12-28T20:15:11Z",
     "author": "YichenZhou113",
-    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-8157600786"
+    "url": "https://github.com/kai-scheduler/KAI-Scheduler/issues/3015#issuecomment-8162992997"
    },
    "reply_waiting": true,
    "state": "open",
    "title": "[Design] Fractional accounting for DRA GPU claims that use part of a device (consumable capacity, KEP-5075)",
-   "updated": "2026-12-28T16:54:30Z"
+   "updated": "2026-12-28T20:15:11Z"
   },
   "https://github.com/kai-scheduler/KAI-Scheduler/pull/2557": {
    "closed_reason": null,
