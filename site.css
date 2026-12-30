@@ -2,56 +2,48 @@
    Uses the tokens every page defines: --bg, --ink, --muted, --line, --teal, --saffron, --display, --body, --mono. */
 .site-head, .site-foot { padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
 .site-in { max-width: 1120px; margin: 0 auto; }
-.site-head .site-in { display: flex; align-items: center; gap: 14px 24px; padding-block: 20px; flex-wrap: wrap; }
+.site-head .site-in { display: flex; align-items: center; gap: 12px 24px; padding-block: 20px 12px; flex-wrap: wrap; }
 .site-brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; flex: none; }
 .site-brand svg { width: 52px; height: 40px; flex: none; }
 .site-brand b { font: 700 20px/1 var(--display); letter-spacing: -0.01em; }
 .site-brand b span { color: var(--teal); }
-.site-nav { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+/* Nine links do not fit beside the brand at 1120px: the nav takes its own row, on the content's left edge */
+.site-nav { flex-basis: 100%; display: flex; gap: 4px 20px; flex-wrap: wrap; justify-content: flex-start; border-bottom: 1px solid var(--line); }
 .site-nav a {
-  display: inline-flex; align-items: center; gap: 7px; padding: 5px 13px; border: 1px solid var(--line); border-radius: 999px;
-  color: var(--ink); text-decoration: none; font: 500 14px/1.2 var(--body); white-space: nowrap;
-  transition: border-color .15s, color .15s;
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 2px solid transparent;
+  color: var(--muted); text-decoration: none; font: 500 15px/1.2 var(--body); white-space: nowrap;
+  transition: color .15s, border-color .15s;
 }
-.site-nav a:hover { border-color: var(--teal); color: var(--teal); }
-.site-nav a[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
-.site-nav a:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; }
-/* NVIDIA + AMD: the logo's two strands, teal and saffron, as the tab's border and mark */
-.site-nav a.duo {
-  border: 1.5px solid transparent;
-  background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(90deg, var(--teal), var(--saffron)) border-box;
-}
-.site-nav a.duo:hover { color: var(--ink); background: linear-gradient(color-mix(in srgb, var(--teal) 8%, var(--bg)), color-mix(in srgb, var(--saffron) 10%, var(--bg))) padding-box, linear-gradient(90deg, var(--teal), var(--saffron)) border-box; }
+.site-nav a:hover { color: var(--ink); }
+.site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.site-nav a:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; border-radius: 4px; }
+/* NVIDIA + AMD: the logo's two strands, teal and saffron, as the link's mark */
 .site-nav a.duo i { display: inline-flex; gap: 3px; }
 .site-nav a.duo i::before, .site-nav a.duo i::after { content: ""; width: 4px; height: 13px; border-radius: 2px; background: var(--teal); }
 .site-nav a.duo i::after { background: var(--saffron); }
 .site-foot { border-top: 1px solid var(--line); margin-top: 24px; }
-.site-foot .site-in { padding-block: 26px 40px; color: var(--muted); font: 14px/1.6 var(--body); display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.site-foot .site-in { padding-block: 24px 40px; color: var(--muted); font: 14px/1.6 var(--body); display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .site-foot a { color: var(--teal); text-underline-offset: 3px; }
 .site-foot .tm { flex-basis: 100%; }
 @media (max-width: 820px) {
-  .site-nav { margin-left: 0; justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: none; }
+  .site-nav { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: none; }
   .site-nav::-webkit-scrollbar { display: none; }
 }
-.page-eyebrow { font: 500 13px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); margin: 0 0 12px; }
+.page-eyebrow { font: 500 14px/1 var(--mono); color: var(--muted); margin: 0 0 12px; }
 /* The animated mark (brand/make_animated_mark.py in the oif repo): threads drop in, the ink weaves them, the crossings
-   lock, tokens leave the cloth; .wv-loop keeps the tokens flowing. Still with prefers-reduced-motion. */
+   lock, tokens leave the cloth. It plays once; still with prefers-reduced-motion. */
 .wv .wv-x { transform-box: fill-box; }
 .wv .wv-warp { transform-origin: 50% 0; animation: wv-drop .55s cubic-bezier(.2,.8,.2,1) both; }
 .wv .wv-warp.s { transform-origin: 50% 100%; animation-delay: .12s; }
 .wv .wv-weft { transform-origin: 0 50%; animation: wv-weave .6s cubic-bezier(.3,.7,.2,1) .5s both; }
 .wv .wv-weft.b { animation-delay: .68s; }
-.wv .wv-cross { transform-origin: 50% 50%; animation: wv-lock .3s cubic-bezier(.2,1.6,.4,1) 1.15s both; }
+.wv .wv-cross { transform-origin: 50% 50%; animation: wv-lock .3s cubic-bezier(.2,.8,.2,1) 1.15s both; }
 .wv .wv-cross.b { animation-delay: 1.27s; }
 .wv .wv-tok { transform-origin: 50% 50%; animation: wv-out .45s cubic-bezier(.2,.8,.2,1) both; }
 .wv .t1 { animation-delay: 1.45s; } .wv .t2 { animation-delay: 1.58s; } .wv .t3 { animation-delay: 1.71s; }
 .wv .r2.t1 { animation-delay: 1.52s; } .wv .r2.t2 { animation-delay: 1.65s; } .wv .r2.t3 { animation-delay: 1.78s; }
-.wv.wv-loop .wv-tok { animation-name: wv-out, wv-flow; animation-duration: .45s, 2.4s; animation-iteration-count: 1, infinite; animation-timing-function: cubic-bezier(.2,.8,.2,1), ease-in-out; animation-fill-mode: both, none; }
-.wv.wv-loop .t1 { animation-delay: 1.45s, 2.6s; } .wv.wv-loop .t2 { animation-delay: 1.58s, 2.8s; } .wv.wv-loop .t3 { animation-delay: 1.71s, 3s; }
-.wv.wv-loop .r2.t1 { animation-delay: 1.52s, 2.7s; } .wv.wv-loop .r2.t2 { animation-delay: 1.65s, 2.9s; } .wv.wv-loop .r2.t3 { animation-delay: 1.78s, 3.1s; }
 @keyframes wv-drop { from { transform: scaleY(0); } to { transform: none; } }
 @keyframes wv-weave { from { transform: scaleX(0); } to { transform: none; } }
 @keyframes wv-lock { from { transform: scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes wv-out { from { transform: translateX(-14px) scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
-@keyframes wv-flow { 0%, 55%, 100% { transform: none; } 25% { transform: translateX(2px) scale(1.14); } }
 @media (prefers-reduced-motion: reduce) { .wv .wv-x { animation: none !important; } }

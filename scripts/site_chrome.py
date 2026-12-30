@@ -88,7 +88,5 @@ for rel, (up, page) in PAGES.items():
     s = raw.decode("utf-8").replace("\r\n", "\n")
     s = put(s, "site-head", head(up, page))
     s = put(s, "site-foot", foot(up))
-    if page == "home":
-        s = put(s, "hero-mark", mark(loop=True, label="Open Inference Fabric logo"))
     p.write_text(s, encoding="utf-8", newline=nl)
     print("updated", rel)
