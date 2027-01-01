@@ -1,6 +1,6 @@
 {
  "failed": [],
- "generated": "2026-12-31T13:14:38Z",
+ "generated": "2027-01-01T13:46:39Z",
  "new": [
   "https://github.com/ROCm/rocm-systems/pull/16042",
   "https://github.com/ai-dynamo/dynamo/issues/21030"
@@ -212,7 +212,7 @@
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3942": {
    "closed_reason": "reopened",
-   "comments": 16,
+   "comments": 15,
    "labels": [
     "area/installation",
     "issue/approved",
@@ -220,14 +220,14 @@
     "team/infra"
    ],
    "last_comment": {
-    "at": "2026-12-31T11:55:36Z",
-    "author": "nsober",
-    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-8253265008"
+    "at": "2026-12-28T15:10:09Z",
+    "author": "manmohanbrahma",
+    "url": "https://github.com/dsx-ai-factory/run-ai/issues/3942#issuecomment-8154663941"
    },
-   "reply_waiting": true,
+   "reply_waiting": false,
    "state": "open",
    "title": "[feature] A setting to replace the New cluster wizard when clusters are installed by other tooling",
-   "updated": "2026-12-31T11:55:36Z"
+   "updated": "2026-12-31T14:03:02Z"
   },
   "https://github.com/dsx-ai-factory/run-ai/issues/3943": {
    "closed_reason": "completed",
